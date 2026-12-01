@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   experiment:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -23,3 +23,16 @@ jobs:
           name: synthetic-retrieval
           path: results.json
       - run: docker build -t rag006-dify-api:1.9.2-v2 infra/morphology
+      - name: Exercise upstream search method in the patched API image
+        run: |
+          docker run --rm --network none --entrypoint python rag006-dify-api:1.9.2-v2 -c '
+          from core.rag.datasource.keyword.jieba.jieba import Jieba
+          from core.rag.datasource.keyword.jieba.jieba_keyword_table_handler import JiebaKeywordTableHandler
+          keys = JiebaKeywordTableHandler().extract_keywords
+          table = {}
+          for node, text in [("a", "Стандартный порт"), ("b", "Ошибка TEST-202")]:
+              for term in keys(text):
+                  table.setdefault(term, set()).add(node)
+          assert Jieba._retrieve_ids_by_query(None, table, "порты") == ["a"]
+          assert Jieba._retrieve_ids_by_query(None, table, "TEST-101") == []
+          '
