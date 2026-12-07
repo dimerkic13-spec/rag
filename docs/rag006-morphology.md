@@ -78,3 +78,7 @@ compose=(docker compose -p rag006-synthetic --env-file data/stand/.env
 [Версии и лицензии](../infra/morphology/NOTICE.md) · [Тесты](../infra/morphology/test_keywords.py) · [Workflow](../.github/workflows/rag-morphology.yml)
 
 **Результат сборки на независимом runner.** 1 декабря 2026 года GitHub Actions на Ubuntu 24.04 выполнил тесты под Python 3.12.12, сохранил артефакт synthetic-retrieval и успешно собрал указанный образ. В собранном контейнере с --network none проверены импорт настоящего класса Jieba, поиск «порты» по документу «Стандартный порт» и пустой ответ на TEST-101 при наличии TEST-202. Вызван штатный метод _retrieve_ids_by_query с таблицей в памяти. HTTP, персистентный индекс, Celery и GigaChat в этот тест не входят. [Журнал CI](https://github.com/dimerkic13-spec/rag/actions/runs/46625416409)
+
+## Новый протокол от 7 декабря
+
+Для пяти профилей, одного документа, 37 вопросов и top_k=3 используйте [формуляр сравнительного эксперимента](rag006-comparison.md). Предыдущие восемь фрагментов и top_k=4 выше относятся к отдельному историческому протоколу.
