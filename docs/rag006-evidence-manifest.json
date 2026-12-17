@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "task": "RAG-006",
+  "repository": "dimerkic13-spec/rag",
+  "pull_request": 10,
+  "branch": "feature/rag-006-russian-morphology",
+  "head": "e16841993c6d33928a2fd5cd417d1800713fb0c7",
+  "base": "b8afb0e0ccae7912f34da6ffeca56c11cf0eb6cb",
+  "run_id": "4850758d-01e0-46aa-9bb0-7a33554c5277",
+  "hash_algorithm": "SHA256",
+  "evidence_classes": {
+    "VERIFIED_DIRECTLY": "Проверены байты или выполнена проверка",
+    "OPERATOR_VERIFIED": "Подтверждено журналом оператора, журнал не получен",
+    "REPORTED_RESULT": "Сводка заказчика",
+    "NOT_AVAILABLE": "Байты недоступны",
+    "REVIEW_REQUIRED": "Нужна дополнительная сверка"
+  },
+  "series_status": "REPORTED_RESULT",
+  "trace_binding": "REVIEW_REQUIRED",
+  "operator_log": "NOT_AVAILABLE",
+  "local_root": "Корень рабочей копии заказчика, пути по разделу 5 ТЗ",
+  "local_artifacts": [
+    {
+      "path": "reports/e2e-cplus-final-20261215-160023/report.md",
+      "expected_sha256": "62E1AED10B37CD53C0234AE6B90CE90EF917CB61E271EF6BF132E06C17509765",
+      "source": "REPORTED_RESULT",
+      "status": "NOT_AVAILABLE",
+      "actual_sha256": null
+    },
+    {
+      "path": "reports/e2e-cplus-final-20261215-160023/review-template.json",
+      "expected_sha256": "7E454876376FE96792313BC9485F3E8AAE49BFADA994F8D9342C1FEE2F2916E2",
+      "source": "REPORTED_RESULT",
+      "status": "NOT_AVAILABLE",
+      "actual_sha256": null
+    },
+    {
+      "path": "reports/e2e-cplus-final-20261215-160023/reviewed.json",
+      "expected_sha256": "6957D6DB226567AD9EA471CD4CD5878135B995C50A37FA8D76FEBDC96F0367F3",
+      "source": "REPORTED_RESULT",
+      "status": "NOT_AVAILABLE",
+      "actual_sha256": null
+    },
+    {
+      "path": "reports/e2e-cplus-final-20261215-160023/summary.json",
+      "expected_sha256": "8869B6C1BC890C7488BA4345A15A92E6755FFB7975C10114D7E3F5B841392301",
+      "source": "REPORTED_RESULT",
+      "status": "NOT_AVAILABLE",
+      "actual_sha256": null
+    },
+    {
+      "path": "reports/e2e-cplus-full-20261215-142653/observations.jsonl",
+      "expected_sha256": "33ECFC3C91BEB87A7E415C998F414132FC80505FC0F40E18ED5278DC59717E98",
+      "source": "REPORTED_RESULT",
+      "status": "NOT_AVAILABLE",
+      "actual_sha256": null
+    },
+    {
+      "path": "reports/e2e-cplus-full-20261215-142653/config.json",
+      "expected_sha256": "B575D05DB773CB05DCFFD04C885C5D6FFDE1074B8FE8AAC6D4F7C7FBFDC0E717",
+      "source": "REPORTED_RESULT",
+      "status": "NOT_AVAILABLE",
+      "actual_sha256": null
+    },
+    {
+      "path": "reports/e2e-cplus-full-20261215-142653/reviews-generation-final.json",
+      "expected_sha256": "056E0D0EBE09E485E49F0E4B772F86E5CE41C853A99C97C4B497863E67B2AED7",
+      "source": "REPORTED_RESULT",
+      "status": "NOT_AVAILABLE",
+      "actual_sha256": null
+    },
+    {
+      "path": "reports/e2e-cplus-full-20261215-142653/rag006-generation-evidence.json",
+      "expected_sha256": "7D0D438EDD9A2FEC7DB372A3CB2040EF03BD2CAF6EC81B64DE309706CE7E7223",
+      "source": "REPORTED_RESULT",
+      "status": "NOT_AVAILABLE",
+      "actual_sha256": null
+    },
+    {
+      "path": "reports/e2e-cplus-full-20261215-142653/rag006-generation-audit.md",
+      "expected_sha256": "DA8CD2AD4633312C13DCE3ADD3A5CDD202D1C7FC59F2DB5F3F3D1A9E8D511645",
+      "source": "REPORTED_RESULT",
+      "status": "NOT_AVAILABLE",
+      "actual_sha256": null
+    },
+    {
+      "path": "reports/e2e-cplus-context-20261215-154404.json",
+      "expected_sha256": "CB6FA26A7B7F3DFE6253DDCD3B5A0B2308200042B2A74E5465493E3361E50AEE",
+      "source": "REPORTED_RESULT",
+      "status": "NOT_AVAILABLE",
+      "actual_sha256": null
+    },
+    {
+      "path": "data/RAG-006-CPLUS-BASELINE.yml",
+      "expected_sha256": "AA05E919FE6699836066994A9C73DF31A609B2DDB6098D99E18BFE6F5D71DF3E",
+      "source": "REPORTED_RESULT",
+      "status": "NOT_AVAILABLE",
+      "actual_sha256": null
+    }
+  ],
+  "repository_files": [
+    {
+      "path": "scripts/rag006_eval.py",
+      "git_sha256": "fac9cebe818fc07f654be80aec935f60916e69f1501ea766db05dc0a8d601180",
+      "bytes": 22186,
+      "status": "VERIFIED_DIRECTLY",
+      "reported_windows_sha256": "C464B224B925AFDCB47829710D76EA163AF62B1D32A7D77B02E0AD5B46548059",
+      "derived_crlf_sha256": "c464b224b925afdcb47829710d76ea163af62b1d32a7d77b02e0ad5b46548059",
+      "windows_original": "NOT_AVAILABLE",
+      "git_eol": "LF"
+    },
+    {
+      "path": "scripts/rag006_lab.py",
+      "git_sha256": "33cd0f3d2546112334a2ee2077e51efc0c2fb5958cf4586845e8c77353060ffc",
+      "bytes": 8295,
+      "status": "VERIFIED_DIRECTLY",
+      "reported_windows_sha256": "0B26BB02A933735108113C4AC832902AAA82EF58AD77C1BC3CDB1AF70D5F9B03",
+      "derived_crlf_sha256": "0b26bb02a933735108113c4ac832902aaa82ef58ad77c1bc3cdb1af70d5f9b03",
+      "windows_original": "NOT_AVAILABLE",
+      "git_eol": "LF"
+    },
+    {
+      "path": "infra/morphology/handler.py",
+      "git_sha256": "84adbec700140463d130cd06e4dcbe326ebc015ffd139f5d9b31da52e267ca40",
+      "bytes": 3997,
+      "status": "VERIFIED_DIRECTLY"
+    },
+    {
+      "path": "infra/morphology/reference/a1_original.py",
+      "git_sha256": "31fd6e149d4649b8c1dc6bd4c5f75c6d2a452a425f6a0735412f897b07ecece4",
+      "bytes": 1303,
+      "status": "VERIFIED_DIRECTLY"
+    },
+    {
+      "path": "tests/datasets/test-manual.txt",
+      "git_sha256": "22fae83e74b5016209af27e8fad61e2691ae7d813032f80a44658e31efa35389",
+      "bytes": 954,
+      "status": "VERIFIED_DIRECTLY"
+    },
+    {
+      "path": "tests/datasets/rag006-fixture.json",
+      "git_sha256": "160d454932374a6c6c375deac7b0c3999063409f5d575cf432bedf066b2d1482",
+      "bytes": 1326,
+      "status": "VERIFIED_DIRECTLY"
+    },
+    {
+      "path": "tests/datasets/rag006-synthetic.json",
+      "git_sha256": "d2f127144f3dfe4bbe3a36ff33cb98071dc597f2ef8badd164074517c8d29e1d",
+      "bytes": 10151,
+      "status": "VERIFIED_DIRECTLY"
+    },
+    {
+      "path": "docs/rag006-results.jsonl",
+      "git_sha256": "eecce0ef18131fd5a7de7d8786db9057981b3121eb0ffe56ba74336171309806",
+      "bytes": 74237,
+      "status": "VERIFIED_DIRECTLY",
+      "protocol": "historical-top4",
+      "profiles_times_budgets": 20,
+      "questions_per_record": 17,
+      "generation": "not_run",
+      "verified_non_timing_cases": 340,
+      "current_report": "rag006-final-report.md",
+      "immutable": true
+    }
+  ],
+  "ci": {
+    "run": 47825747451,
+    "merge_ref": "0d393993ce4b393f07576f3367e8e13284d92fe4",
+    "status": "VERIFIED_DIRECTLY",
+    "archives": [
+      {
+        "id": 16062785928,
+        "name": "rag006-offline-five-profiles",
+        "sha256": "7bee7b3dffdf4f14f118bb21ff63b9ace5bae90efc4b435f0bdde1da8203ca98",
+        "bytes": 130838
+      },
+      {
+        "id": 16061673586,
+        "name": "synthetic-retrieval",
+        "sha256": "c841cb73dbdd2382232c161636a5b779e751c37e2011a4ee3cc36c0ee73b55a4",
+        "bytes": 3789
+      }
+    ]
+  }
+}
