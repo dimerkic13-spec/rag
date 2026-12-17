@@ -1,0 +1,12 @@
+x-morph: &morph
+  image: rag006-dify-api:1.9.2-v2
+  pull_policy: never
+  environment:
+    RAG_MORPH_MODE: ${RAG_MORPH_MODE:-C}
+    RAG_MORPH_ALIASES: ${RAG_MORPH_ALIASES:-}
+    RAG_KEY_LIMIT: ${RAG_KEY_LIMIT:-priority}
+    RAG_PROTECTED_TERMS: ${RAG_PROTECTED_TERMS:-}
+services:
+  api: *morph
+  worker: *morph
+  worker_beat: *morph

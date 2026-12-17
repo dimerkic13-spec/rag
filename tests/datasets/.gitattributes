@@ -1,0 +1,2 @@
+test-manual.txt -text -filter -diff
+rag006-*.json text eol=lf

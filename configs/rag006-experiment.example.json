@@ -1,0 +1,15 @@
+{
+  "base_url": "http://127.0.0.1:8081",
+  "dataset_id": "e67f9ac9-308f-4c0a-8c85-0a4e1d2cb428",
+  "document_id": "37fb2b86-996a-46d5-8179-61ddb557a5ca",
+  "profile": "C+",
+  "keyword_limit": 10,
+  "protected_terms": "",
+  "verified_settings": {
+    "app_id": null, "app_name": null, "model": null, "temperature": null, "top_p": null,
+    "max_tokens": null, "system_prompt_sha256": null, "user_prompt_sha256": null,
+    "context_binding": null, "user_binding": null, "memory": null,
+    "vision": null, "reranking": null, "score_threshold": null, "top_k": null,
+    "plugin_version": null
+  }
+}
